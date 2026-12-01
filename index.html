@@ -78,7 +78,7 @@ async function loadRSS(){
    const all=batches.flatMap(b=>b&&b.items?b.items:[]);
    if(all.length){
      const unique=all.filter((item,i)=>all.findIndex(x=>x.title===item.title)===i).slice(0,9);
-     const posts=unique.map((x,i)=>({title:cleanText(x.title),category:i%2===0?"Drone News":"Aviation & Safety",date:x.pubDate?new Date(x.pubDate).toLocaleDateString("en-US",{month:"short",day:"numeric"}):"Latest",desc:cleanText(x.description||x.content||"Latest developments in drone technology, operations, aviation safety and industry.").slice(0,190),img:(x.thumbnail||((x.enclosure&&x.enclosure.link))||((cleanText(x.description||x.content).match(/https?:\\/\\/[^\\s"<>]+\\.(?:jpg|jpeg|png|webp)/i)||[])[0]||fallback[i%fallback.length].img)}));
+     const posts=unique.map((x,i)=>({title:cleanText(x.title),category:i%2===0?"Drone News":"Aviation & Safety",date:x.pubDate?new Date(x.pubDate).toLocaleDateString("en-US",{month:"short",day:"numeric"}):"Latest",desc:cleanText(x.description||x.content||"Latest developments in drone technology, operations, aviation safety and industry.").slice(0,190),img:(x.thumbnail||((x.enclosure&&x.enclosure.link))||(fallback[i%fallback.length].img)}));
      renderNews(posts);
      document.getElementById("rsscontent").innerHTML=posts.slice(0,3).map(p=>'<b>'+p.title+'</b>').join('<span class="rssdot">•</span>');
      document.getElementById("feednotice").textContent="Updated from RSS news feeds. Headlines and summaries are presented here without external article, affiliate or publisher links.";
