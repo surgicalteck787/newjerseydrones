@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>New Jersey Drones</title>
+    <link>https://newjerseydrones.vercel.app/</link>
+    <description>Drone news, technology, industry updates, guides and reviews.</description>
+    <language>en-us</language>
+    <item>
+      <title>Latest Drone News</title>
+      <link>https://newjerseydrones.vercel.app/latest-news/</link>
+      <description>Browse the latest drone and unmanned aviation updates.</description>
+    </item>
+    <item>
+      <title>Drone Industry Guides</title>
+      <link>https://newjerseydrones.vercel.app/industries/</link>
+      <description>Explore drone applications across industries.</description>
+    </item>
+    <item>
+      <title>Drone Trackers</title>
+      <link>https://newjerseydrones.vercel.app/trackers/</link>
+      <description>Browse tracker resources and New Jersey town guides.</description>
+    </item>
+  </channel>
+</rss>
