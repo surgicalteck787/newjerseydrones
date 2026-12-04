@@ -10,14 +10,33 @@
 <style>
 :root{color-scheme:light;--ink:#182333;--muted:#536174;--line:#dce3eb;--accent:#155eef;--wash:#f4f7fb}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:17px/1.75 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.article{max-width:900px;margin:0 auto;padding:38px 24px 76px}header{padding:30px 0 24px;border-bottom:1px solid var(--line);margin-bottom:30px}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.14;letter-spacing:-.035em;margin:0 0 18px}h2{font-size:1.65rem;line-height:1.25;margin:42px 0 14px;letter-spacing:-.02em}h3{font-size:1.2rem;margin:25px 0 8px}p{margin:0 0 18px}.dek{font-size:1.15rem;color:var(--muted);max-width:760px}.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.09em;font-size:.78rem}.callout{background:var(--wash);border-left:4px solid var(--accent);padding:18px 20px;margin:24px 0;border-radius:5px}.callout p:last-child{margin-bottom:0}ul,ol{padding-left:25px;margin:0 0 20px}li{margin:7px 0}a{color:#155eef;text-decoration:underline;text-underline-offset:3px}table{width:100%;border-collapse:collapse;margin:22px 0;font-size:.95rem}th,td{text-align:left;vertical-align:top;padding:12px;border:1px solid var(--line)}th{background:var(--wash)}.faq{border-top:1px solid var(--line);padding:17px 0}.faq h3{margin-top:0}footer{border-top:1px solid var(--line);margin-top:44px;padding-top:24px;color:var(--muted);font-size:.94rem}.sources li{overflow-wrap:anywhere}@media(max-width:600px){.article{padding:24px 17px 55px}table{display:block;overflow-x:auto;white-space:normal}}
 </style>
+<style id="nj-article-enhancement">
+body{background:#f3f7fb!important;color:#17283b!important;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif!important;line-height:1.78}
+body>main,body>article,main.wrap,main.article,.wrap{max-width:980px!important;margin:30px auto!important;padding:clamp(20px,4vw,48px)!important;background:#fff!important;border:1px solid #e1e9f1!important;border-radius:16px!important;box-shadow:0 12px 38px rgba(13,37,61,.07)}
+h1{font-family:Inter,Arial,sans-serif!important;font-size:clamp(2rem,4.5vw,3.15rem)!important;line-height:1.12!important;letter-spacing:-.04em!important;color:#0b2035!important}
+h2{font-family:Inter,Arial,sans-serif!important;font-size:clamp(1.35rem,2.6vw,1.8rem)!important;line-height:1.25!important;color:#102b47!important;margin-top:38px!important}
+h3{color:#173b5b!important}
+p,li{color:#42546a}
+a{color:#087bd8}
+.nj-breadcrumb{max-width:980px;margin:22px auto 0;padding:0 26px;color:#6a7d90;font-size:12px;font-weight:700}
+.nj-breadcrumb a{color:#087bd8;text-decoration:none}
+.nj-article-hero{margin:26px 0 32px;border-radius:13px;overflow:hidden;background:#e8f0f7}
+.nj-article-hero img{width:100%;height:clamp(220px,40vw,440px);display:block;object-fit:cover}
+.nj-article-hero figcaption{padding:9px 13px;background:#f3f7fb;color:#6b7b8c;font-size:11px}
+.nj-related{margin:40px 0 0;padding:23px 25px;background:linear-gradient(135deg,#eaf5ff,#f6faff);border:1px solid #d7e9f8;border-radius:12px}
+.nj-related h2{margin:0 0 7px!important;font-size:24px!important}
+.nj-related p{margin:0 0 14px;font-size:14px}
+.nj-related a{display:inline-block;background:#087de0;color:white!important;padding:11px 16px;border-radius:6px;text-decoration:none;font-size:12px;font-weight:800}
+@media(max-width:640px){body>main,body>article,main.wrap,main.article,.wrap{margin:12px auto!important;padding:20px 17px!important;border-radius:10px!important}.nj-breadcrumb{margin-top:14px;padding:0 18px}.nj-article-hero img{height:220px}}
+</style>
 </head>
-<body>
+<body><nav class="nj-breadcrumb"><a href="/">Home</a> &nbsp;›&nbsp; <a href="/blog/">Blog</a> &nbsp;›&nbsp; <a href="/drone-laws/">FAA Drone Rules</a></nav>
 <main class="article">
 <header>
 <div class="eyebrow">Drone regulations and operational safety</div>
 <h1>FAA Drone Rules Near Railroad Tracks, Trains and Rail Yards</h1>
 <p class="dek">Rail corridors can look like convenient locations for aerial photography, inspections and mapping. But operating near active tracks requires careful flight planning, respect for railroad property, and a clear understanding of what federal aviation rules do—and do not—authorize.</p>
-</header>
+</header><figure class="nj-article-hero"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1400&q=85" alt="Railway tracks extending through the landscape" loading="eager" fetchpriority="high"><figcaption>Illustrative image for this FAA drone operations guide.</figcaption></figure>
 
 <p>Drone pilots may be asked to photograph a railway bridge, inspect a freight corridor, document track conditions or capture a passing passenger train. These missions can involve moving equipment, workers, public crossings, overhead electrical infrastructure and restricted railroad facilities. A safe operation starts by separating aviation compliance from permission to access or use railroad property.</p>
 
@@ -126,7 +145,7 @@
 <li><a href="https://trespasstoolkit.fra.dot.gov/eLib/Details/L00042">Federal Railroad Administration — Unmanned Aircraft Systems</a></li>
 <li><a href="https://www.faa.gov/uas/commercial_operators/part_107_waivers">FAA — Part 107 Waivers</a></li>
 </ul>
-<footer><p>Educational information only, not legal advice. Regulations and site-specific requirements can change. Check the current eCFR, FAA notices and applicable railroad policies before every operation.</p></footer>
+<footer><p>Educational information only, not legal advice. Regulations and site-specific requirements can change. Check the current eCFR, FAA notices and applicable railroad policies before every operation.</p><aside class="nj-related"><h2>Explore the FAA Drone Rules Library</h2><p>Find related guidance on Part 107, controlled airspace, pilot responsibilities and special operating locations.</p><a href="/drone-laws/">Browse all FAA drone guides →</a></aside></footer>
 </main>
 </body>
 </html>
