@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://newjerseydrones.vercel.app/sitemap.xml
