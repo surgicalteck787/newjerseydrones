@@ -10,12 +10,31 @@
 <style>
 :root{color-scheme:light;--ink:#172235;--muted:#536176;--blue:#155eef;--line:#e4eaf2;--soft:#f4f7fb}*{box-sizing:border-box}body{margin:0;font:17px/1.75 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink)}.wrap{max-width:900px;margin:auto;padding:32px 22px 70px}header{padding:42px 0 28px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;letter-spacing:-.035em;margin:12px 0 18px}h2{font-size:1.65rem;line-height:1.25;margin:42px 0 12px}h3{font-size:1.15rem;margin:25px 0 8px}.dek{font-size:1.2rem;color:var(--muted)}.meta{font-size:14px;color:var(--muted)}p{margin:15px 0}a{color:var(--blue);text-underline-offset:3px}.callout{background:var(--soft);border-left:4px solid var(--blue);padding:17px 20px;margin:24px 0;border-radius:7px}li{margin:8px 0}.sources{font-size:15px;color:var(--muted)}.disclaimer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);margin-top:44px;padding-top:18px}
 </style>
+<style id="nj-article-enhancement">
+body{background:#f3f7fb!important;color:#17283b!important;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif!important;line-height:1.78}
+body>main,body>article,main.wrap,main.article,.wrap{max-width:980px!important;margin:30px auto!important;padding:clamp(20px,4vw,48px)!important;background:#fff!important;border:1px solid #e1e9f1!important;border-radius:16px!important;box-shadow:0 12px 38px rgba(13,37,61,.07)}
+h1{font-family:Inter,Arial,sans-serif!important;font-size:clamp(2rem,4.5vw,3.15rem)!important;line-height:1.12!important;letter-spacing:-.04em!important;color:#0b2035!important}
+h2{font-family:Inter,Arial,sans-serif!important;font-size:clamp(1.35rem,2.6vw,1.8rem)!important;line-height:1.25!important;color:#102b47!important;margin-top:38px!important}
+h3{color:#173b5b!important}
+p,li{color:#42546a}
+a{color:#087bd8}
+.nj-breadcrumb{max-width:980px;margin:22px auto 0;padding:0 26px;color:#6a7d90;font-size:12px;font-weight:700}
+.nj-breadcrumb a{color:#087bd8;text-decoration:none}
+.nj-article-hero{margin:26px 0 32px;border-radius:13px;overflow:hidden;background:#e8f0f7}
+.nj-article-hero img{width:100%;height:clamp(220px,40vw,440px);display:block;object-fit:cover}
+.nj-article-hero figcaption{padding:9px 13px;background:#f3f7fb;color:#6b7b8c;font-size:11px}
+.nj-related{margin:40px 0 0;padding:23px 25px;background:linear-gradient(135deg,#eaf5ff,#f6faff);border:1px solid #d7e9f8;border-radius:12px}
+.nj-related h2{margin:0 0 7px!important;font-size:24px!important}
+.nj-related p{margin:0 0 14px;font-size:14px}
+.nj-related a{display:inline-block;background:#087de0;color:white!important;padding:11px 16px;border-radius:6px;text-decoration:none;font-size:12px;font-weight:800}
+@media(max-width:640px){body>main,body>article,main.wrap,main.article,.wrap{margin:12px auto!important;padding:20px 17px!important;border-radius:10px!important}.nj-breadcrumb{margin-top:14px;padding:0 18px}.nj-article-hero img{height:220px}}
+</style>
 </head>
-<body><main class="wrap">
+<body><nav class="nj-breadcrumb"><a href="/">Home</a> &nbsp;›&nbsp; <a href="/blog/">Blog</a> &nbsp;›&nbsp; <a href="/drone-laws/">FAA Drone Rules</a></nav><main class="wrap">
 <header><div class="eyebrow">FAA UAS Regulations • Spaceflight Safety</div>
 <h1>FAA Drone Rules Near Rocket Launches and Spaceflight Operations</h1>
 <p class="dek">Rocket launches and spacecraft reentries can trigger special airspace restrictions. Part 107 pilots must also give way to launch and reentry vehicles and remain clear of collision hazards.</p>
-<p class="meta">Regulatory guide • Based on 14 CFR Part 107 and FAA spaceflight airspace guidance</p></header>
+<p class="meta">Regulatory guide • Based on 14 CFR Part 107 and FAA spaceflight airspace guidance</p></header><figure class="nj-article-hero"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1400&q=85" alt="Earth and spaceflight from orbit" loading="eager" fetchpriority="high"><figcaption>Illustrative image for this FAA drone operations guide.</figcaption></figure>
 <article>
 <p>Drone flights near a spaceport or launch corridor require more than checking an ordinary airport map. A rocket launch or spacecraft reentry can involve a temporary flight restriction (TFR), hazard areas, and air traffic procedures designed to keep nonparticipating aircraft away from the operation. Small unmanned aircraft are aircraft for these purposes and are not exempt merely because they fly at low altitude.</p>
 <p>Two regulatory ideas are especially important. First, <strong>14 CFR §107.37</strong> expressly requires a small unmanned aircraft to yield right of way to launch and reentry vehicles. Second, <strong>14 CFR §91.143</strong> provides for flight limitations in the proximity of spaceflight operations when the FAA issues the applicable notice. These rules work together but do different jobs.</p>
@@ -114,4 +133,4 @@
 <li><a href="https://www.faa.gov/documentLibrary/media/Order/7210.3EE_Bsc_w_Chg_1_dtd_8-7-25.pdf" rel="noopener">FAA Order JO 7210.3 — Flight limitations in the proximity of spaceflight operations</a>.</li>
 </ul>
 <p class="disclaimer">This article is general educational information, not legal advice or airspace authorization. TFRs and launch schedules change. Always check current FAA notices and obtain all required permissions before operating.</p>
-</article></main></body></html>
+<aside class="nj-related"><h2>Explore the FAA Drone Rules Library</h2><p>Find related guidance on Part 107, controlled airspace, pilot responsibilities and special operating locations.</p><a href="/drone-laws/">Browse all FAA drone guides →</a></aside></article></main></body></html>
